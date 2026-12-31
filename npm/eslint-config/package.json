@@ -33,8 +33,8 @@
     "@eslint/js": "10.0.1",
     "@eslint/markdown": "8.0.3",
     "eslint": "catalog:",
-    "eslint-config-prettier": "10.1.8",
-    "globals": "17.11.0"
+    "eslint-config-prettier": "10.2.0",
+    "globals": "17.15.1"
   },
   "devDependencies": {
     "@revi/prettier-config": "../prettier-config",
@@ -42,7 +42,7 @@
     "prettier": "catalog:"
   },
   "peerDependencies": {
-    "eslint": "10.12.0"
+    "eslint": "10.17.0"
   },
   "packageManager": "pnpm@11.24.0",
   "publishConfig": {

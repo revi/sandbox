@@ -19,13 +19,13 @@
     "@adguard/aglint": "3.0.2",
     "@revi/eslint-config": "./npm/eslint-config",
     "@revi/prettier-config": "./npm/prettier-config",
-    "@types/node": "26.1.2",
+    "@types/node": "26.6.12",
     "csslint": "1.0.5",
     "eslint": "catalog:",
-    "eslint-config-wikimedia": "0.32.5",
+    "eslint-config-wikimedia": "0.33.1",
     "jshint": "2.13.6",
     "prettier": "catalog:",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "optionalDependencies": {
     "renovate": "44.6.0"
